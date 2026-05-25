@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>SM KINGDOM</title>
+    <style>
+        body { background-color: #050505; color: #fff; font-family: Arial, sans-serif; margin: 0; }
+        .header { display: flex; justify-content: space-between; align-items: center; padding: 15px; background: #111; border-bottom: 2px solid #222; }
+        .cart-icon { cursor: pointer; font-size: 24px; }
+        .product-card { background: #111; border: 1px solid #333; padding: 15px; margin: 10px; border-radius: 10px; }
+        .btn { background: #008000; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <div class="cart-icon" onclick="alert('السلة فارغة')">🛒 <span id="count">0</span></div>
+    <div>SM KINGDOM</div>
+    <div>☰</div>
+</div>
+
+<div class="product-card">
+    <h3/ GOLD حزمة </h3>
+    <p>السعر: 5 ريال</p>
+    <button class="btn" onclick="addToCart(5)">إضافة للسلة</button>
+</div>
+
+<div class="product-card">
+    <h3>حزمة كبار الشخصيات</h3>
+    <p>السعر: 12 ريال</p>
+    <button class="btn" onclick="addToCart(12)">إضافة للسلة</button>
+</div>
+
+<div class="product-card">
+    <h3>حزمة البرمجة الكاملة</h3>
+    <p>السعر: 20 ريال</p>
+    <button class="btn" onclick="addToCart(20)">إضافة للسلة</button>
+</div>
+
+<script>
+    let cartCount = 0;
+    function addToCart(price) {
+        let name = prompt("أدخل اسمك الكريم لإتمام الطلب:");
+        if (name) {
+            cartCount++;
+            document.getElementById('count').innerText = cartCount;
+            alert("تمت الإضافة بنجاح يا " + name);
+        }
+    }
+</script>
+</body>
+</html>
